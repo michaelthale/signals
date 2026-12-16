@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-15T16:38:52+00:00",
+ "updated": "2026-12-16T07:57:10+00:00",
  "coins": {
   "BTC": {
    "src": "OKX perp",
-   "funding": 4.5897898146e-05,
-   "oi_usd": 1379969137.1284032
+   "funding": -9.5162693111e-06,
+   "oi_usd": 1398491354.0429444
   },
   "ETH": {
    "src": "OKX perp",
-   "funding": 2.6524880775e-06,
-   "oi_usd": 948142286.9631116
+   "funding": 4.3784136904e-05,
+   "oi_usd": 950488343.4951811
   },
   "XRP": {
    "src": "OKX perp",
-   "funding": 1.35152435444e-05,
-   "oi_usd": 52580967.05399998
+   "funding": -2.9295447918e-05,
+   "oi_usd": 55021910.82079998
   },
   "KAS": {
    "src": "Gate.io perp",
-   "funding": 4.78e-05,
-   "oi_usd": 726728.096
+   "funding": 1.13e-05,
+   "oi_usd": 636607.184
   }
  },
  "macro": {
   "dxy": {
-   "last": 105.87,
-   "chg5d": 1.08,
+   "last": 106.05,
+   "chg5d": 1.25,
    "ema50": 103.36,
    "ema200": 101.01,
    "trend": "up"
   },
   "spx": {
-   "last": 6957.18,
-   "chg5d": -4.13,
-   "ema50": 7393.99,
-   "ema200": 7376.23,
+   "last": 6984.58,
+   "chg5d": -3.29,
+   "ema50": 7411.71,
+   "ema200": 7379.11,
    "trend": "mixed"
   },
   "ndx": {
-   "last": 23360.97,
-   "chg5d": -2.77,
-   "ema50": 24858.84,
-   "ema200": 25123.84,
+   "last": 23308.75,
+   "chg5d": -2.17,
+   "ema50": 24919.17,
+   "ema200": 25145.99,
    "trend": "down"
   },
-  "btc_dom": 53.53,
-  "mcap_chg24h": -6.27,
+  "btc_dom": 53.19,
+  "mcap_chg24h": -1.45,
   "fng": {
-   "value": 5,
+   "value": 6,
    "label": "Extreme Fear"
   },
   "risk_score": -2,
