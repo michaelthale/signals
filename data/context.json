@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-21T22:29:19+00:00",
+ "updated": "2026-12-22T03:47:38+00:00",
  "coins": {
   "BTC": {
    "src": "OKX perp",
-   "funding": 2.8305858639e-06,
-   "oi_usd": 1406092315.911687
+   "funding": 2.50795197922e-05,
+   "oi_usd": 1424066274.8610358
   },
   "ETH": {
    "src": "OKX perp",
-   "funding": 5.8250702656e-06,
-   "oi_usd": 1003713022.256002
+   "funding": 6.44889900373e-05,
+   "oi_usd": 997007682.2862017
   },
   "XRP": {
    "src": "OKX perp",
-   "funding": -2.5107361532e-06,
-   "oi_usd": 61807837.785599984
+   "funding": 6.98407417658e-05,
+   "oi_usd": 61685841.625199996
   },
   "KAS": {
    "src": "Gate.io perp",
-   "funding": -0.000568,
-   "oi_usd": 301638.284
+   "funding": 2.88e-05,
+   "oi_usd": 324455.805
   }
  },
  "macro": {
   "dxy": {
-   "last": 106.15,
-   "chg5d": 0.21,
-   "ema50": 103.79,
-   "ema200": 101.23,
+   "last": 106.28,
+   "chg5d": 0.53,
+   "ema50": 103.88,
+   "ema200": 101.28,
    "trend": "up"
   },
   "spx": {
@@ -44,10 +44,10 @@
    "ema200": 25125.25,
    "trend": "mixed"
   },
-  "btc_dom": 53.03,
-  "mcap_chg24h": -3.93,
+  "btc_dom": 53.29,
+  "mcap_chg24h": -1.51,
   "fng": {
-   "value": 14,
+   "value": 12,
    "label": "Extreme Fear"
   },
   "risk_score": -2,
