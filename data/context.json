@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-26T09:41:52+00:00",
+ "updated": "2026-12-26T16:13:05+00:00",
  "coins": {
   "BTC": {
    "src": "OKX perp",
-   "funding": -1.76388032817e-05,
-   "oi_usd": 1709264511.430019
+   "funding": 1.25943371062e-05,
+   "oi_usd": 1732519504.945447
   },
   "ETH": {
    "src": "OKX perp",
-   "funding": -2.81823999646e-05,
-   "oi_usd": 1080721310.6161723
+   "funding": -8.3977904539e-06,
+   "oi_usd": 1081152243.637351
   },
   "XRP": {
    "src": "OKX perp",
-   "funding": 2.92832454001e-05,
-   "oi_usd": 67428099.34050001
+   "funding": 1.36947579445e-05,
+   "oi_usd": 68884542.76799999
   },
   "KAS": {
    "src": "Gate.io perp",
    "funding": 0.0001,
-   "oi_usd": 375139.568
+   "oi_usd": 392703.102
   }
  },
  "macro": {
@@ -44,8 +44,8 @@
    "ema200": 25134.32,
    "trend": "mixed"
   },
-  "btc_dom": 55.26,
-  "mcap_chg24h": -5.74,
+  "btc_dom": 55.35,
+  "mcap_chg24h": -4.53,
   "fng": {
    "value": 15,
    "label": "Extreme Fear"
